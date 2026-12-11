@@ -1,11 +1,24 @@
 {
   "name": "koalafix",
-  "version": "0.1.0",
-  "description": "KoalaFix, your team's shared memory: Devin recalls the team's decisions, rules and facts before it acts, saves new ones, and checks in on the files it is about to change.",
-  "author": { "name": "KoalaFix" },
+  "displayName": "KoalaFix",
+  "version": "0.1.1",
+  "description": "Give Devin your team's shared memory: it recalls decisions, rules and facts before it acts and saves new ones for every teammate's agent",
+  "shortDescription": "Shared team memory for AI agents",
+  "logo": "logo.svg",
+  "author": {
+    "name": "KoalaFix"
+  },
   "homepage": "https://koalafix.com",
   "repository": "https://github.com/KoalaFix/koalafix-devin",
   "license": "LicenseRef-KoalaFix-Proprietary",
-  "keywords": ["koalafix", "memory", "team-memory", "mcp"],
-  "platforms": ["cloud", "local"]
+  "keywords": [
+    "koalafix",
+    "memory",
+    "team-memory",
+    "mcp"
+  ],
+  "platforms": [
+    "cloud",
+    "local"
+  ]
 }
