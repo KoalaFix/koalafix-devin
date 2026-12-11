@@ -1,8 +1,8 @@
 {
   "name": "koalafix",
   "displayName": "KoalaFix",
-  "version": "0.1.1",
-  "description": "Give Devin your team's shared memory: it recalls decisions, rules and facts before it acts and saves new ones for every teammate's agent",
+  "version": "0.1.2",
+  "description": "Recall your team's decisions, rules and facts before Devin acts, and save new ones for every teammate's agent",
   "shortDescription": "Shared team memory for AI agents",
   "logo": "logo.svg",
   "author": {
