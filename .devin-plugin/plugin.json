@@ -1,0 +1,11 @@
+{
+  "name": "koalafix",
+  "version": "0.1.0",
+  "description": "KoalaFix, your team's shared memory: Devin recalls the team's decisions, rules and facts before it acts, saves new ones, and checks in on the files it is about to change.",
+  "author": { "name": "KoalaFix" },
+  "homepage": "https://koalafix.com",
+  "repository": "https://github.com/KoalaFix/koalafix-devin",
+  "license": "LicenseRef-KoalaFix-Proprietary",
+  "keywords": ["koalafix", "memory", "team-memory", "mcp"],
+  "platforms": ["cloud", "local"]
+}

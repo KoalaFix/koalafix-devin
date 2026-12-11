@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "koalafix": {
+      "url": "https://mcp.koalafix.com/mcp",
+      "tokenScope": "user"
+    }
+  }
+}
